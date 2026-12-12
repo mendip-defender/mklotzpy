@@ -20,6 +20,10 @@ This repository was made for three reasons.
 
 ## How do I run the utilities?
 
+### Windows program
+
+[Download Mklotz.Calculators.exe](https://github.com/mendip-defender/mklotzpy/releases/latest/download/Mklotz.Calculators.exe) and run it. It has Python versions of all the utilities in one window, with diagrams and notes, and needs no installation. It is not signed, so Windows may show a warning the first time it runs. Older versions and release notes are on the [releases page](https://github.com/mendip-defender/mklotzpy/releases).
+
 ### DOS EXE
 
 To run the original DOS versions (.EXE files), get a DOS emulator like [DOSBox](https://www.dosbox.com/).
@@ -42,7 +46,7 @@ The [mklotz-calculators](mklotz-calculators) folder has a Python version of ever
 
 `python3 mklotz-calculators/calculators.py`
 
-Each one also runs on its own, in a window or in the terminal, and there is a script to build a single Windows .EXE. See [its README](mklotz-calculators/README.md), which also lists where the answers differ from Marv's originals, or go straight to the [list of calculators](mklotz-calculators/index.md).
+Each one also runs on its own, in a window or in the terminal, and there is a script to build the Windows program above. See [its README](mklotz-calculators/README.md), which also lists where the answers differ from Marv's originals, or go straight to the [list of calculators](mklotz-calculators/index.md).
 
 ### Python, terminal only
 

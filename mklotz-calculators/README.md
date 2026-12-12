@@ -6,7 +6,7 @@ Python versions of the 133 DOS calculators that Marvin W. Klotz wrote for home m
 
 ## Using it
 
-**On Windows**, run `Mklotz Calculators.exe`. The exe is not kept in this repository; see below for how to build it. Once built, it needs no installation and no Python. There is a tab for each group, a list of calculators down the left side, and a search box above the list. Answers and drawings update as you type. **Help** (or F1) shows the notes for a calculator.
+**On Windows**, [download Mklotz.Calculators.exe](https://github.com/mendip-defender/mklotzpy/releases/latest/download/Mklotz.Calculators.exe) from the [latest release](https://github.com/mendip-defender/mklotzpy/releases/latest) and run it. It needs no installation and no Python. There is a tab for each group, a list of calculators down the left side, and a search box above the list. Answers and drawings update as you type. **Help** (or F1) shows the notes for a calculator.
 
 The exe is not signed, so Windows may show a "Windows protected your PC" message the first time it runs.
 
@@ -31,7 +31,7 @@ Each page keeps Marv's own text under "Original notes". Where there was no text 
 
 The calculators use each `.DAT` file as their starting data. In the window, you can edit the data, open a file of your own, or save your version.
 
-To rebuild the exe after a change:
+The exe is not kept in the repository itself. To build it, for example after a change:
 
     python -m pip install pyinstaller
     python tools/build_exe.py
