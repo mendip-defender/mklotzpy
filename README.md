@@ -1,5 +1,7 @@
 # mklotzpy
 
+> **The Python calculators and the Windows program have moved to [mklotz-calculators](https://github.com/mendip-defender/mklotz-calculators).** New versions are released there, with more calculators than the copies here. Get the [latest Windows program](https://github.com/mendip-defender/mklotz-calculators/releases/latest) from there too.
+
 ## This repository
 
 This repository contains software utilities for common machine shop calculations, written by Marv Klotz, and some attempts to convert them into a format which is easier to run.
